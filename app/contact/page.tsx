@@ -3,9 +3,12 @@ import type { Metadata } from "next";
 export const metadata: Metadata = { title: "About — Personal Web" };
 
 export default function AboutPage() {
+  // สร้างตัวแปรเก็บ Class เพื่อความสะอาดของโค้ด
+  const linkClass = "text-lg ml-11 block text-gray-700 transition-all duration-300 hover:translate-x-1 no-underline";
+
   return (
     <section className="container mx-auto px-6 py-10">
-      <h1 className="text-3xl font-bold mb-4 flex items-center gap-2">
+      <h1 className="gradient-text text-2xl tracking-wide hover:opacity-80 transition">
         📞 Contact
       </h1>
 
@@ -13,34 +16,49 @@ export default function AboutPage() {
         สามารถติดต่อได้ที่ช่องทางต่อไปนี้ 👇
       </p>
 
-      <div className="card bg-white shadow-md rounded-xl p-6 border border-gray-200">
-        <div className="space-y-6">
+      <div className="card bg-white shadow-md rounded-xl p-8 border border-gray-200">
+        <div className="space-y-8">
 
-          <div>
-            <h2 className="text-2xl font-semibold mb-2 flex items-center gap-2">
-              💙 Facebook
+          {/* Facebook */}
+          <div className="group">
+            <h2 className="text-2xl font-semibold mb-2 flex items-center gap-3 text-blue-600">
+              <span className="text-3xl">💙</span> Facebook
             </h2>
-            <ul className="list-disc list-inside text-lg ml-4">
-              <li>👤 A'Afnan Hayeeyeb</li>
-            </ul>
+            <a 
+              href="https://www.facebook.com/share/18FP3z1vJV/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className={`${linkClass} hover:text-blue-600 !no-underline`}
+              style={{ textDecoration: 'none' }} // ย้ำอีกครั้งด้วย inline style
+            >
+              👤 A'Afnan Hayeeyeb
+            </a>
           </div>
 
-          <div>
-            <h2 className="text-2xl font-semibold mb-2 flex items-center gap-2">
-              📸 Instagram
+          {/* Instagram */}
+          <div className="group">
+            <h2 className="text-2xl font-semibold mb-2 flex items-center gap-3 text-pink-600">
+              <span className="text-3xl">📸</span> Instagram
             </h2>
-            <ul className="list-disc list-inside text-lg ml-4">
-              <li>✨ a_afnpn._</li>
-            </ul>
+            <a 
+              href="https://www.instagram.com/a_afnpn.n_" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className={`${linkClass} hover:text-pink-600 !no-underline`}
+              style={{ textDecoration: 'none' }}
+            >
+              ✨ a_afnpn._
+            </a>
           </div>
 
-          <div>
-            <h2 className="text-2xl font-semibold mb-2 flex items-center gap-2">
-              💬 Line
+          {/* Line */}
+          <div className="group">
+            <h2 className="text-2xl font-semibold mb-2 flex items-center gap-3 text-green-600">
+              <span className="text-3xl">💬</span> Line
             </h2>
-            <ul className="list-disc list-inside text-lg ml-4">
-              <li>🌿 VýAØko</li>
-            </ul>
+            <div className="text-lg ml-11 text-gray-700">
+              🌿 VýAØko
+            </div>
           </div>
 
         </div>

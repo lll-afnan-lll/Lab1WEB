@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Project — Personal Web" };
 export default function AboutPage() {
   return (
     <section className="container mx-auto px-6 py-10">
-      <h1 className="text-3xl font-bold mb-4 flex items-center gap-2">
+      <h1 className="gradient-text text-2xl tracking-wide hover:opacity-80 transition">
         🚀 Project
       </h1>
 

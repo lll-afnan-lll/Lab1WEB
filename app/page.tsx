@@ -2,7 +2,9 @@ export default function HomePage() {
 
   return (
     <section className="container">
-      <h1>Welcome to My Personal Web</h1>
+      <h1 className="gradient-text text-2xl tracking-wide hover:opacity-80 transition">
+        Welcome to My Personal Web
+      </h1>
       <p>
         เว็บไซต์ส่วนตัวสำหรับรายวิชา Advanced Web Development —
         ใช้เมนูด้านบนเพื่อไปยังหน้า About / Course / Project / Contact
